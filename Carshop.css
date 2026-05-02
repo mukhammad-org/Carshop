@@ -1,0 +1,147 @@
+
+h1{
+color: #F00;
+font-family: "Inknut Antiqua";
+font-size: 75px;
+font-style: normal;
+font-weight: 400;
+line-height: normal;
+text-decoration: none;
+}
+body{
+width:100%;
+height:100vh;
+background-image: url('../Assets/Edited.jpg');
+background-repeat: no-repeat;
+background-size: cover;
+
+}
+p{
+color: #f1f1f1;
+font-family: "Inria Sans";
+font-size: 25px;
+font-style: normal;
+font-weight: 400;
+line-height: normal;
+margin-top:55px;
+}
+main{
+    height:20vh;
+    width:100%;
+    max-width:100%;
+    display: flex;
+    align-items: center;
+    gap:10px;
+    margin-left:20px;
+    margin-top:-45px;
+    flex-wrap: wrap;
+}
+.divided{
+    display: flex;
+    align-items: center;
+    gap:45px;
+   margin-left:auto;
+   flex-wrap: wrap;
+   color:white;
+}
+a:hover{
+    color:red;
+    transform: 1.2s ease-in-out;
+    cursor:pointer;
+}
+h1:hover{
+    color:white;
+    transform: 0.3s ease-in-out;
+    cursor:pointer;
+}
+hr{
+    color:white;
+    margin-top:-50px
+}
+h2{
+    color:white;
+    font-family: "Inria Sans";
+}
+div:not(.divided){
+    flex:1;
+    background-repeat: no-repeat;
+    ;
+    border:2px solid white;
+    text-align: center;
+    border-radius: 20px;
+    height: auto;
+    width: 30%;
+}
+section{
+    display:flex;
+    align-items: center;
+   margin: 100px 0px 0px 0px;
+   height: 80vh;
+   width:90%;
+    gap:60px;   
+    margin: auto;
+    margin-top:90px;
+}
+.imgg{
+    margin-top:1px;
+}
+img:not(.imgg){
+     height:30vh;
+        width:100%;
+    border-radius: 20px;
+    margin-bottom:-40px;
+    padding:0px;
+}
+a{
+    color:white;  
+    text-decoration: none;
+}
+div:not(.divided):hover{
+    transform: 0.9s ease-in-out;
+    cursor:pointer;
+    transform: scale(1.1);
+}
+input{
+margin-top:25px;
+border-radius:9px;
+border:1px solid rgb(57, 33, 33);
+background-color: transparent;
+height: 40px;
+}
+input[placeholder]{
+    color:#9f9f9f;
+    font-size: 15px;
+    font-family: "Inria Sans";
+}
+button{
+    background-color: transparent;
+    font-size: 20px;
+    border:none;
+   visibility: hidden;
+}
+button:hover{
+   background-color: yellowgreen;
+    transform: 0.3s ease-in-out;
+    cursor:pointer;
+    transform: scale(0.9);
+    border-radius: 10px;
+}
+input:hover{
+    border-color: goldenrod;
+    transform: 0.3s ease-in-out;
+    cursor:pointer;
+    transform: scale(1.1);
+}
+button:nth-last-of-type(1){
+     visibility: visible;
+    background-color: rgb(95, 138, 104);
+    color:black;
+    border-radius: 12px;
+    font-family: monospace;
+}
+.processing{
+    background-color: rgb(95, 138, 104);
+    color:black;
+    border-radius: 12px;
+    font-family: monospace;
+}   

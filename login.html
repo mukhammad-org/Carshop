@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Log in</title>
+    <link rel="stylesheet" href="../CSS/login.css">
+</head>
+<body>
+    <main>
+        <h1> Happy to see you again!</h1>
+       <form action="/login" method="post">
+        <h2>You can log in by entering your credentials below:</h2>
+        <label for="username"><input type="text" id="username" name="username"  placeholder="Please enter your username" required><br><br></label>
+        <label for="password"><input type="password" id="password" name="password" placeholder="Please enter your password" required><br><br></label>
+        <button type="submit">
+Log in</button>
+    
+        </form>
+        <p>Don't have an account? <a href="/register">Sign up</a></p>
+    </main>
+</body>
+</html>
